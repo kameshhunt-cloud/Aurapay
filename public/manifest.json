@@ -1,0 +1,15 @@
+{
+  "name": "AuraPay",
+  "short_name": "AuraPay",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#051424",
+  "theme_color": "#4cd7f6",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10041/10041913.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
